@@ -1,5 +1,7 @@
 # iHelp — installable incident-reporting demo
 
+**Based on our leading Rapid Emergency System (RES)**
+
 A responsive Progressive Web App (PWA) prototype for the iHelp incident-reporting project. It includes email-or-phone sign-in/sign-up, an account-free urgent-report path, a standard reporting workflow, optional location capture, evidence selection, duplicate-incident linking for registered reports, category-based example authority routing, and per-authority referral status simulation.
 
 ## Run locally
