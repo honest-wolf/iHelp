@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">League of Arab States emblem-inspired icon</title>
+  <desc id="desc">A green laurel wreath surrounding a gold crescent and Arabic lettering.</desc>
+  <defs>
+    <style>
+      .leaf{fill:#287a45;stroke:#175b32;stroke-width:.7}
+      .gold{fill:#d2ae37}
+    </style>
+  </defs>
+  <g fill="none" stroke="#287a45" stroke-width="2.2" stroke-linecap="round">
+    <path d="M10 51C2 36 7 15 24 6M54 51C62 36 57 15 40 6"/>
+  </g>
+  <g class="leaf">
+    <ellipse cx="10" cy="42" rx="3.1" ry="7" transform="rotate(-35 10 42)"/>
+    <ellipse cx="8" cy="32" rx="3.1" ry="7" transform="rotate(-18 8 32)"/>
+    <ellipse cx="11" cy="22" rx="3.1" ry="7" transform="rotate(12 11 22)"/>
+    <ellipse cx="18" cy="13" rx="3.1" ry="7" transform="rotate(34 18 13)"/>
+    <ellipse cx="54" cy="42" rx="3.1" ry="7" transform="rotate(35 54 42)"/>
+    <ellipse cx="56" cy="32" rx="3.1" ry="7" transform="rotate(18 56 32)"/>
+    <ellipse cx="53" cy="22" rx="3.1" ry="7" transform="rotate(-12 53 22)"/>
+    <ellipse cx="46" cy="13" rx="3.1" ry="7" transform="rotate(-34 46 13)"/>
+    <ellipse cx="25" cy="7" rx="3" ry="6" transform="rotate(65 25 7)"/>
+    <ellipse cx="39" cy="7" rx="3" ry="6" transform="rotate(-65 39 7)"/>
+  </g>
+  <circle cx="32" cy="32" r="21.4" fill="#fff" stroke="#d2ae37" stroke-width="1.7"/>
+  <circle cx="32" cy="32" r="18.2" fill="none" stroke="#b8342b" stroke-width="2" stroke-dasharray="2.2 2.4"/>
+  <path class="gold" d="M36.8 17.8a15 15 0 1 0 9.5 24.9A13.2 13.2 0 1 1 36.8 17.8Z"/>
+  <path d="M21 27.1c4-3.1 8-3.1 11.6-.7 3.2-2.2 6.7-2 10.1.4" fill="none" stroke="#1d2a24" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="32" y="34.8" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Tahoma,Arial,sans-serif" font-size="6.1" font-weight="700" fill="#1d2a24">جامعة الدول</text>
+  <text x="32" y="41.1" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Tahoma,Arial,sans-serif" font-size="5.6" font-weight="700" fill="#1d2a24">العربية</text>
+  <path d="M27.5 54.5q4.5 4 9 0" fill="none" stroke="#287a45" stroke-width="2" stroke-linecap="round"/>
+</svg>
